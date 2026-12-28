@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/halsedis/xn--trringhusemarked-lxb.dk/
+    - /bin/cp -R index.html .htaccess robots.txt sitemap.xml img fonts $DEPLOYPATH
